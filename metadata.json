@@ -1,0 +1,6 @@
+{
+  "name": "Lagos House",
+  "description": "Mobile-first 2D top-down reality-TV life & strategy simulation game inspired by Big Brother Naija: LAGOS HOUSE: ALL STARS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
